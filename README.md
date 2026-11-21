@@ -13,7 +13,7 @@ Lab assignments for the Object-Oriented Programming with C++ course. Each file i
 | # | File | Topic | Key concepts |
 | --- | --- | --- | --- |
 | 1 | `Ass01.cpp` | Class basics | `Student` with name, roll number and marks; percentage calculation |
-| 2 | `Ass02.cpp` | Constructors | `Employee` with default and parameterized constructors |
+| 2 | `Ass02.cpp` | Constructors | `Employee` with default, parameterized and copy constructors |
 | 3 | `Ass03.cpp` | Operator overloading | `Complex` number addition via `operator+` |
 | 4 | `assignment4.cpp` | Parameter passing | Swapping two values with references and with pointers |
 | 5 | `Ass05.cpp` | Friend classes | `Student` and `Result` sharing private data; static counter |
@@ -100,6 +100,25 @@ Compiled binaries and object files are ignored by git — build artifacts are no
 The menu programs loop until you pick Exit, and `Ass01.cpp` keeps printing "Invalid choice" forever if
 stdin hits EOF — run them in an interactive terminal (or pipe a trailing `exit` choice) rather than
 redirecting an empty file into them.
+
+### What each program asks for
+
+Useful when you are marking or scripting a run:
+
+| Program | Prompts |
+| --- | --- |
+| `Ass01.cpp` | Student name, roll number, marks per subject (0–100); menu 1 enter / 2 report / 3 exit |
+| `Ass02.cpp` | Menu 1 default / 2 parameterized / 3 copy constructor; name, employee ID, monthly salary |
+| `Ass03.cpp` | Menu 1 add / 2 exit; real and imaginary parts for two complex numbers |
+| `assignment4.cpp` | Two numbers for reference swap, two for pointer swap, array size then its elements |
+| `Ass05.cpp` | Roll number, student name, marks |
+| `Ass06.cpp` | Student name, roll number, teacher name, subject, exam marks (0–100), sports points |
+| `Ass07.cpp` | Student name, roll number, course, teacher name, subject |
+| `Ass08.cpp` | Account holder name, initial balance (Rs.); menu choice; deposit or withdrawal amount (Rs.) |
+| `Ass09.cpp` | Student name, course name, PRN |
+| `Ass10.cpp` | Student name, roll number, marks in three subjects |
+| `Ass11.cpp` | Menu 1 add / 2 display / 3 search / 4 delete / 5 average price / 6 exit; book ID, title, author, price |
+| `Ass12.cpp` | Menu 1–5; Celsius temperature, kilometres, or a decimal value depending on the choice |
 
 ### Compiler flags
 
