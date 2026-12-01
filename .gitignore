@@ -6,6 +6,7 @@
 *.ilk
 *.pdb
 a.out
+build/
 
 # editor files
 .vscode/
