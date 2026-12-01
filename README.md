@@ -6,7 +6,7 @@ Lab assignments for the Object-Oriented Programming with C++ course. Each file i
 
 - 12 standalone C++ programs
 - C++11 or newer (move semantics and `override` are used)
-- No build system or external libraries — a single compiler command per file
+- No external libraries — each file is one compiler command; optional `build.ps1` and `Makefile` helpers are included
 
 ## Assignments
 
@@ -80,6 +80,20 @@ Get-ChildItem *.cpp | ForEach-Object {
 
 Compiled binaries and object files are ignored by git — build artifacts are not committed.
 
+Or use the helper script, which compiles every file into `build\`:
+
+```powershell
+.\build.ps1
+```
+
+With make:
+
+```bash
+make
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) before adding an assignment or changing the build setup.
+
 ## Running them
 
 | Program | Reads input | Menu loop |
@@ -92,7 +106,7 @@ Compiled binaries and object files are ignored by git — build artifacts are no
 | `Ass06.cpp` | yes | no |
 | `Ass07.cpp` | yes | no |
 | `Ass08.cpp` | yes | yes |
-| `Ass09.cpp` | **no** — runs start to finish | no |
+| `Ass09.cpp` | yes (name, course, PRN) | no |
 | `Ass10.cpp` | yes | no |
 | `Ass11.cpp` | yes | yes |
 | `Ass12.cpp` | yes | yes (1–5, 5 = exit) |
